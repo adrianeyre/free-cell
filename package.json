@@ -1,6 +1,6 @@
 {
 	"name": "free-cell",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"private": false,
 	"description": "FreeCell Game — a remake of the classic solitaire card game, written in TypeScript on a 2D canvas",
 	"keywords": [
