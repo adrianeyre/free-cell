@@ -2,5 +2,5 @@ dist
 coverage
 node_modules
 public
-package-lock.json
+pnpm-lock.yaml
 CHANGELOG.md
